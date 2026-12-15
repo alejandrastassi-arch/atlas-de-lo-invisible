@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas de lo invisible</title>
-<meta name="description" content="Agendas, cuadernos e ilustraciones impresas con obras originales de Alejandra Stassi.">
+<meta name="description" content="Agendas, cuadernos, postales e ilustraciones con obras originales de Alejandra Stassi.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -99,7 +99,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  <div class="in hgrid">
   <h1>Atlas de lo invisible</h1>
   <div>
-   <p>Ilustraciones que nacen sin saber adónde van: cada trazo abre el camino al siguiente. Ahora también viven en agendas, cuadernos e ilustraciones impresas para usar y regalar.</p>
+   <p>Ilustraciones que nacen sin saber adónde van: cada trazo abre el camino al siguiente. Ahora también viven en agendas, cuadernos, postales e ilustraciones impresas para usar y regalar.</p>
    <div class="hcta"><a class="btn p" href="#tienda">Ver la tienda</a><a class="btn" href="#tienda" data-mode="d">Elegir por dibujo</a></div>
   </div>
  </div>
@@ -233,6 +233,63 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .hk::before{content:"";position:absolute;left:26%;right:26%;top:0;height:9.5%;background:linear-gradient(to top right,transparent calc(50% - 1px),#7f9488 calc(50% - .5px),#7f9488 calc(50% + .5px),transparent calc(50% + 1px)) 0 0/50% 100% no-repeat,linear-gradient(to top left,transparent calc(50% - 1px),#7f9488 calc(50% - .5px),#7f9488 calc(50% + .5px),transparent calc(50% + 1px)) 100% 0/50% 100% no-repeat}
 .hk::after{content:"";position:absolute;left:calc(50% - 4px);top:-4px;width:8px;height:8px;border-radius:50%;background:#7f9488}
 .hk .frm{width:100%}
+/* preventa y otras medidas */
+.prebox{display:flex;flex-direction:column;gap:.15rem;margin:.2rem 0 .4rem;padding:.7rem .9rem;border-radius:14px;background:var(--soft);border:1px solid var(--gold);border-left:5px solid var(--gold);font:400 14px/1.4 var(--f);color:var(--ink)}
+.prebox b{color:var(--gold);font-weight:500;font-size:15px}
+.othr{margin:.6rem 0 0}
+.lnk{border:0;background:none;padding:0;color:var(--pop);font:500 inherit;font-size:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* foto real */
+.realb{position:absolute;right:10px;bottom:10px;z-index:3;display:flex;align-items:center;gap:.4rem;padding:3px 10px 3px 3px;border-radius:999px;border:0;background:var(--bg);color:var(--ink);font:500 13px var(--f);box-shadow:0 6px 16px -8px rgba(0,0,0,.35);cursor:pointer}
+.realb img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.realb:hover{background:var(--pop);color:var(--popi)}
+.vw{display:flex;gap:.3rem;padding:.25rem;margin-bottom:.6rem;background:var(--soft);border:1px solid var(--line);border-radius:999px;width:max-content;max-width:100%}
+.vw button{display:flex;align-items:center;gap:.35rem;min-height:38px;padding:0 1rem;border:0;border-radius:999px;background:transparent;color:var(--ink);font:500 14px var(--f);cursor:pointer}
+.vw button[aria-pressed="true"]{background:var(--pop);color:var(--popi)}
+.mv.isreal{background:#1e3229}
+.real{margin:0;width:100%;height:100%;position:relative;display:grid;place-items:center;overflow:hidden;border-radius:18px}
+.mv .real img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain!important}
+@media(max-width:700px){.mv.isreal{height:min(62svh,470px)}}
+.real figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);color:#1e3229;font:500 13px var(--f);padding:.25rem .7rem;border-radius:999px}
+.phs{font-size:14px}
+@media(max-width:700px){.realb{top:auto;right:6px;bottom:6px;padding:2px 7px 2px 2px;font-size:11px;gap:.25rem}.realb img{width:28px;height:28px}.phs{display:block;font-size:12px;line-height:1.2}}
+.dprice .cu{font-size:16px;color:var(--mut);font-weight:400}
+.dhint{display:block;margin-top:.35rem;font:400 14px/1.35 var(--f);color:var(--gold)}
+.dhint.ok{color:var(--pop);font-weight:500}
+/* ilustraciones: frente y dorso */
+.pcx{width:100%;height:100%;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:3cqi 7cqi;padding:4cqi 0}
+.pcs{display:flex;flex-direction:column;align-items:center;gap:2.4cqi}
+.pcs>small{font:500 clamp(12px,3.2cqi,15px) var(--f);color:var(--mut)}
+.pcd{width:34cqi;aspect-ratio:105/148;background:#fff;border-radius:3px;box-shadow:0 14px 24px -14px rgba(20,40,30,.55),0 0 0 1px rgba(0,0,0,.05)}
+.pcf{padding:1.6cqi;transform:rotate(-3deg);margin-bottom:8cqi}
+.pcf img{width:100%;height:100%;object-fit:cover;display:block}
+.pcw{position:relative;padding:0 10cqi 8cqi 0}
+.pcb{position:relative;display:grid;grid-template-columns:58% 42%;padding:3cqi 2.4cqi 4.6cqi;color:#5d6b63}
+.pcl{background:repeating-linear-gradient(to bottom,transparent 0 calc(2.6cqi - 1px),#c9d2cc calc(2.6cqi - 1px) 2.6cqi);margin:2.4cqi 2cqi 0 0;border-right:1px solid #c9d2cc}
+.pcr{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;padding:0 0 1cqi 1.6cqi}
+.stamp{width:8.6cqi;aspect-ratio:4/5;border:1px dashed #a9b5ad;font:400 1.35cqi var(--f);display:grid;place-items:center;text-align:center}
+.para{align-self:stretch;font:400 1.8cqi var(--f);border-bottom:1px solid #c9d2cc;padding-bottom:.3cqi}
+.pcft{position:absolute;left:2.4cqi;right:2.4cqi;bottom:1.4cqi;font:400 1.2cqi/1.2 var(--f);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dmh,.dmv{position:absolute;font:500 clamp(10px,2.7cqi,13px) var(--f);color:var(--pop);display:flex;align-items:center;gap:.4em;white-space:nowrap}
+.dmh{left:0;right:10cqi;bottom:0;height:5cqi;justify-content:center;border-top:1.5px solid var(--pop)}
+.dmv{top:0;bottom:8cqi;right:7cqi;width:0;border-left:1.5px solid var(--pop)}
+.dmv b{position:absolute;left:5px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-weight:500}
+.dmh::before,.dmh::after{content:"";position:absolute;top:-5px;width:1.5px;height:8px;background:var(--pop)}.dmh::before{left:0}.dmh::after{right:0}
+.dmv::before,.dmv::after{content:"";position:absolute;left:-5px;height:1.5px;width:8px;background:var(--pop)}.dmv::before{top:0}.dmv::after{bottom:0}
+.pcz{flex-basis:100%;text-align:center;font:500 clamp(12px,3.2cqi,15px) var(--f);color:var(--ink)}
+/* precio por cantidad */
+#dPrice .pnow{font-size:inherit}
+.pold{margin-left:.5rem;font-size:18px;color:var(--mut);font-weight:400}
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.7rem 0 .55rem}
+.tier{position:relative;border:1px solid var(--line);border-radius:14px;padding:.5rem .75rem;background:var(--soft);opacity:.6;transition:.25s}
+.tier b{display:block;font:500 19px var(--f)}
+.tier small{font:400 13px var(--f);color:var(--mut)}
+.tier.on{opacity:1;border-color:var(--pop);box-shadow:inset 0 0 0 1px var(--pop);background:var(--card)}
+.tier i{position:absolute;top:-9px;right:10px;background:var(--pop);color:var(--popi);font:500 11px var(--f);font-style:normal;padding:.1rem .5rem;border-radius:999px}
+.prog{height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--pop));transition:width .35s}
+.dprice .dhint{font-size:14px}
+.cpb{display:flex;flex-direction:column;gap:.4rem;padding:.7rem .85rem;margin-bottom:.8rem;border-radius:14px;background:var(--soft);border:1px solid var(--line);font:400 14px var(--f);color:var(--gold)}
+.cpb.ok{color:var(--pop);font-weight:500}
 /* cartas en sobre */
 .cards{position:relative;width:70%;aspect-ratio:1/.95}
 .env{position:absolute;left:8%;right:8%;bottom:0;height:46%;background:#e8dcc7;border-radius:4px;box-shadow:0 12px 22px -12px rgba(40,20,60,.45)}
@@ -250,7 +307,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .cards .fan img{width:46%}
 .fan img{position:absolute;width:52%;aspect-ratio:2/3;object-fit:cover;border:5px solid #fff;border-radius:7px;box-shadow:0 10px 20px -8px rgba(0,0,0,.45)}
 .fan img:nth-child(1){left:0;top:10%;transform:rotate(-10deg)}.fan img:nth-child(2){left:24%;top:2%;transform:rotate(1deg);z-index:1}.fan img:nth-child(3){left:48%;top:11%;transform:rotate(11deg)}
-.prt{width:52%;background:#fff;padding:5%;box-shadow:0 14px 24px -10px rgba(0,0,0,.4);transform:rotate(-2.5deg)}
+.prt{width:var(--w,52%);background:#fff;padding:3.5%;box-shadow:0 14px 24px -10px rgba(0,0,0,.4);transform:rotate(-2.5deg)}
 .frm img,.prt img{width:100%;height:auto}
 .frm{width:50%;border:clamp(6px,2.2cqi,12px) solid #23302a;background:#fdfdfc;padding:9%;box-shadow:0 18px 26px -12px rgba(0,0,0,.5)}
 .cus{width:56%;aspect-ratio:3/4;border:2px dashed var(--mut);border-radius:6px;display:grid;place-items:center;text-align:center;padding:1rem;font:500 clamp(20px,7cqi,34px)/1 var(--h);color:var(--pop)}
@@ -261,7 +318,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
   <div class="mode" role="tablist" aria-label="Cómo querés elegir"><button role="tab" id="mP" aria-selected="true">Por producto</button><button role="tab" id="mD" aria-selected="false">Por dibujo</button></div>
   <div class="pgrid" id="pgrid"></div>
   <div id="dwrap" hidden><p class="lead" style="margin-bottom:1.4rem">Tocá el dibujo que te gusta y elegí en qué objeto lo querés.</p><div id="dgrid"></div></div>
-  <p class="sample">Agendas y cuadernos son tamaño A5. Agendas: $33.000. Cuadernos de 80 hojas: $33.000. Los de 100 hojas, el cambio de frases (desde $10.000), las ilustraciones impresas y los pedidos personalizados se confirman por WhatsApp.</p>
+  <p class="sample">Agendas y cuadernos son tamaño A5. Agendas 2027 (preventa, entrega desde enero): $35.000. Cuadernos de 80 hojas: $33.000. Postales (A6): $5.000 cada una, o $3.000 cada una llevando 12 o más. Ilustraciones: A5 $20.000, A4 $25.000, A3 $35.000. Los cuadernos de 100 hojas, el cambio de frases (desde $10.000) y los pedidos personalizados se confirman por WhatsApp.</p>
  </div>
 </section>
 
@@ -279,7 +336,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
  <div class="in pg">
   <div>
    <h2>Tu idea, hecha a medida</h2>
-   <p class="lead">Agendas, cuadernos e ilustraciones impresas pensados para vos: el dibujo, las frases del interior y una dedicatoria a tu gusto. El precio se coordina según cada idea.</p>
+   <p class="lead">Agendas, cuadernos y postales pensados para vos: el dibujo, las frases del interior y una dedicatoria a tu gusto. El precio se coordina según cada idea.</p>
    <button class="btn p" id="pedBtn">Contame tu idea</button>
   </div>
   <ol class="steps">
@@ -322,14 +379,14 @@ details p{margin:0 0 1.1rem;color:var(--mut);font-size:16px}
     <details><summary>¿Cuánto tarda mi pedido?</summary><p>Todos los pedidos tienen un tiempo de preparación, aunque algunos productos pueden estar en stock. Al confirmar te digo la fecha exacta.</p></details>
     <details><summary>¿Hacen envíos?</summary><p>Sí, a todo el país. El costo depende del destino y se suma al confirmar. También podés retirar en persona.</p></details>
     <details><summary>¿Cómo pago?</summary><p>Por transferencia o en efectivo. Lo coordinamos por WhatsApp cuando confirmás el pedido.</p></details>
-    <details><summary>¿Qué tamaño tienen?</summary><p>Las agendas y los cuadernos son A5, con tapa dura y anillado metálico. Las ilustraciones impresas tienen las medidas estándar de este tipo de impresiones; el tamaño está sujeto a disponibilidad.</p></details>
-    <details><summary>¿Cuánto cuestan?</summary><p>Agendas: $33.000. Cuadernos de 80 hojas: $33.000. Los de 100 hojas, las ilustraciones impresas y los pedidos personalizados se confirman por WhatsApp.</p></details>
+    <details><summary>¿Qué tamaño tienen?</summary><p>Las agendas y los cuadernos son A5, con tapa dura y anillado metálico. Las postales son tamaño A6, con el dorso listo para escribir como una carta.</p></details>
+    <details><summary>¿Cuánto cuestan?</summary><p>Agendas 2027 (preventa, entrega desde enero): $35.000. Cuadernos de 80 hojas: $33.000. Postales: $5.000 cada una, o $3.000 cada una llevando 12 o más. Ilustraciones: A5 $20.000, A4 $25.000 y A3 $35.000. Los cuadernos de 100 hojas y los pedidos personalizados se confirman por WhatsApp.</p></details>
    </div>
    <div>
     <details><summary>¿Qué tienen los cuadernos por dentro?</summary><p>Frases al azar y pequeños dibujos en márgenes y esquinas, elegidos por Alejandra. Son distintos en cada cuaderno, así que no hay dos iguales.</p></details>
     <details><summary>¿Puedo cambiar las frases?</summary><p>Sí. Si querés frases de un artista en particular o personalizar todas las frases del interior, se hace un recargo desde $10.000, que puede variar según cuánto se personalice.</p></details>
     <details><summary>¿Puedo agregar una dedicatoria?</summary><p>Sí, podés escribir una dedicatoria o una frase para el interior, de hasta 200 caracteres. Va tal cual la escribís.</p></details>
-    <details><summary>¿Puedo elegir cualquier ilustración?</summary><p>Sí. Todas las obras de la galería pueden ir en agendas, cuadernos e ilustraciones impresas.</p></details>
+    <details><summary>¿Puedo elegir cualquier ilustración?</summary><p>Sí. Todas las obras de la galería pueden ir en agendas, cuadernos, postales e ilustraciones.</p></details>
     <details><summary>¿Es para regalo?</summary><p>Avisame en “Notas y aclaraciones” al hacer el pedido y lo preparo para regalar.</p></details>
    </div>
   </div>
@@ -350,7 +407,7 @@ details p{margin:0 0 1.1rem;color:var(--mut);font-size:16px}
    <h2>Sobre Alejandra</h2>
    <p>Alejandra Stassi dibuja sin plan previo. Al empezar una obra no sabe cuál será el resultado: cada trazo abre el camino al siguiente y la imagen se va revelando mientras sucede.</p>
    <p>Así nació la Sala 1, El inicio, y así sigue creciendo la serie Frecuencias alquímicas: un elemento químico por obra, numerado por su número atómico.</p>
-   <p class="note">ya van 25 elementos, y contando</p>
+   <p class="note">ya van 26 elementos, y contando</p>
    <a class="btn" href="https://www.instagram.com/alejandrastassiyosoy/" target="_blank" rel="noopener" style="margin-top:.6rem"><span class="covi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>Seguila en Instagram</a>
   </div>
  </div>
@@ -373,7 +430,7 @@ details p{margin:0 0 1.1rem;color:var(--mut);font-size:16px}
   <div class="fg">
    <div><h2>Hablemos</h2><p>Para consultar precios, medidas, stock o pedidos especiales.</p><p style="font-size:20px;color:var(--ink);white-space:nowrap">+54 9 3468-646658</p>
     <a class="btn w" id="ftWa" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn" href="tel:+5493468646658">Llamar</a><a class="btn" href="https://www.instagram.com/alejandrastassiyosoy/" target="_blank" rel="noopener"><span class="covi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>Instagram</a><p style="margin-top:.8rem">Instagram: <a href="https://www.instagram.com/alejandrastassiyosoy/" target="_blank" rel="noopener" style="text-decoration:underline">@alejandrastassiyosoy</a></p></div>
-   <div><p style="color:var(--ink);font-weight:500">Tienda</p><ul><li><a href="#tienda">Agendas y cuadernos</a></li><li><a href="#tienda">Ilustraciones impresas</a></li><li><a href="#a-pedido">Personalizados</a></li></ul></div>
+   <div><p style="color:var(--ink);font-weight:500">Tienda</p><ul><li><a href="#tienda">Agendas y cuadernos</a></li><li><a href="#tienda">Postales e ilustraciones</a></li><li><a href="#a-pedido">Personalizados</a></li></ul></div>
    <div><p style="color:var(--ink);font-weight:500">Info</p><ul><li><a href="#tienda" data-mode="d">Elegir por dibujo</a></li><li><a href="#a-pedido">Pedidos personalizados</a></li><li><a href="#como-comprar">Cómo comprar</a></li><li><a href="#artista">Sobre Alejandra</a></li></ul></div>
   </div>
   <p class="cp">© Alejandra Stassi · Todas las ilustraciones son obra original y no pueden reproducirse sin permiso.</p>
@@ -601,9 +658,9 @@ h2{font-size:30px}
 <div class="sheet modal" id="det" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
  <div class="shd"><h3 id="dName"></h3><button class="x" data-close aria-label="Cerrar">×</button></div>
  <div class="sbody"><div class="dg">
-  <div><div class="mv" id="dMock"></div></div>
+  <div><div class="vw" id="dVw" role="group" aria-label="Vista" hidden><button type="button" data-vw="0">Vista previa</button><button type="button" data-vw="1"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Foto real</button></div><div class="mv" id="dMock"></div></div>
   <div>
-   <p class="dprice" id="dPrice"></p><p class="ddesc" id="dDesc"></p>
+   <p class="dprice" id="dPrice"></p><p class="ddesc" id="dDesc"></p><div class="prebox" id="dPre" hidden><b>Preventa · Agenda 2027</b><span></span></div><p class="fine othr" id="dOth" hidden>También hay A5 y A4, con espacio para la carta o dedicatoria. <button type="button" class="lnk" id="dOthB">Pedila como pedido personalizado</button></p>
    <div id="dOpts"></div>
    <div id="dCmW" hidden><h4 id="dCmH">Portada</h4><div class="seg" id="dCm" role="group" aria-label="Portadas"></div></div>
    <div id="dArtW"><h4 style="display:flex;justify-content:space-between;gap:1rem"><span id="dArtH">Ilustración</span><span class="cnt" id="dCount"></span></h4><div class="seg" id="dMulti" style="margin-bottom:.7rem"><button class="chip" data-fill="s1">Completar con Sala 1</button><button class="chip" data-fill="s2">Completar con Sala 2</button><button class="chip" data-fill="all">Completar al azar</button><button class="chip" data-fill="clear">Vaciar</button></div><div class="arts" id="dArts" role="group" aria-label="Elegir ilustración"></div><p class="alab" id="dArtL"></p></div>
@@ -660,7 +717,7 @@ h2{font-size:30px}
 {
 /* ===== Datos editables ===== */
 const WA="5493468646658";
-const ART=[[672,1000,""],[677,1000,""],[700,1000,""],[665,1000,"Palabras con burbujas arcoíris"],[697,1000,"Sonidos desde el ser"],[675,1000,"Súper cabeza águila marina"],[669,1000,"Alada en acuarelas"],[720,1000,""],[695,1000,"Cornetas turbo"],[669,1000,"Faro 111"],[667,1000,"Forte mix"],[672,1000,""],[672,1000,""],[684,1000,""],[745,1000,""],[1000,684,"Alados multicolor"],[675,1000,"","H",1],[1000,700,"","He",2],[706,1000,"","Li",3],[701,1000,"","Be",4],[1000,709,"","B",5],[700,1000,"","C",6],[654,1000,"","N",7],[681,1000,"","O",8],[668,1000,"","F",9],[694,1000,"","Ne",10],[700,1000,"","Na",11],[692,1000,"","Mg",12],[702,1000,"","Al",13],[681,1000,"","Si",14],[670,1000,"","P",15],[691,1000,"","S",16],[701,1000,"","Cl",17],[705,1000,"","Ar",18],[686,1000,"","K",19],[689,1000,"","Ca",20],[694,1000,"","Sc",21],[1000,689,"","Ti",22],[705,1000,"","V",23],[691,1000,"","Cr",24],[714,1000,"","Mn",25]];
+const ART=[[672,1000,""],[677,1000,""],[700,1000,""],[665,1000,"Palabras con burbujas arcoíris"],[697,1000,"Sonidos desde el ser"],[675,1000,"Súper cabeza águila marina"],[669,1000,"Alada en acuarelas"],[720,1000,""],[695,1000,"Cornetas turbo"],[669,1000,"Faro 111"],[667,1000,"Forte mix"],[672,1000,""],[672,1000,""],[684,1000,""],[745,1000,""],[1000,684,"Alados multicolor"],[675,1000,"","H",1],[1000,700,"","He",2],[706,1000,"","Li",3],[701,1000,"","Be",4],[1000,709,"","B",5],[700,1000,"","C",6],[654,1000,"","N",7],[681,1000,"","O",8],[668,1000,"","F",9],[694,1000,"","Ne",10],[700,1000,"","Na",11],[692,1000,"","Mg",12],[702,1000,"","Al",13],[681,1000,"","Si",14],[670,1000,"","P",15],[691,1000,"","S",16],[701,1000,"","Cl",17],[705,1000,"","Ar",18],[686,1000,"","K",19],[689,1000,"","Ca",20],[694,1000,"","Sc",21],[1000,689,"","Ti",22],[705,1000,"","V",23],[691,1000,"","Cr",24],[714,1000,"","Mn",25],[604,1000,""],[710,1000,"","Fe",26]];
 const PH=["Habita el instante.","Observa y crea.","Todo se transforma.","Escucha el silencio.","Confía en el proceso.","La imaginación abre puertas."];
 /* precio: número en pesos; opts: variantes con su precio; pick: se elige ilustración; phrase: lleva frase */
 /* opciones extra de agenda y cuaderno (sin cambio de precio) */
@@ -668,13 +725,13 @@ const EXH=[["Cantidad de hojas",["80 hojas","100 hojas"]],["Papel",["Reciclado (
 /* agenda: la cantidad de hojas depende de si es semanal o diaria, así que solo se elige el papel */
 const EXA=[EXH[1]];
 const P=[
- {id:"agenda",cat:"agendas",name:"Agenda 2027 ilustrada",desc:"Agenda 2027, tamaño A5, tapa dura y anillado metálico. Elegís la portada, el diseño interior y el papel.",opts:[["Semanal",33000],["Diaria",33000]],ol:"Diseño interior",ex:EXA,mock:"agenda",art:11,pick:1,tag:"Nueva"},
- {id:"cuaderno",cat:"cuadernos",name:"Cuaderno con frases",desc:"Tamaño A5, tapa dura y anillado metálico. Por dentro trae frases al azar y dibujitos en márgenes y esquinas: no hay dos iguales. Podés sumar una dedicatoria. 80 hojas: $33.000.",opts:[["Rayadas",33000],["Lisas",33000],["Punteadas",33000]],ol:"Hojas",ex:EXH,mock:"book",art:0,pick:1,inner:1,tag:"Más pedido"},
- {id:"cartas",cat:"cartas",name:"Ilustraciones impresas",desc:"Elegís cuántas querés, de 1 a 15, y el dibujo de cada una. El tamaño está sujeto a disponibilidad, en las medidas estándar de este tipo de impresiones.",opts:[["Impresiones",0]],pt:"Precio a confirmar",mock:"fan",arts:[16,21,3],multi:15},
+ {id:"pedido",cat:"pedido",name:"Pedido personalizado",desc:"Una agenda, un cuaderno o postales pensados para vos: portada, frases y dedicatoria a tu gusto.",opts:[["A coordinar",0]],pt:"Precio a coordinar",mock:"custom"},
+ {id:"cartas",cat:"cartas",name:"Postales",desc:"Elegís cuántas querés y el dibujo de cada una. Tamaño A6. Por detrás traen el espacio para escribir. Otras medidas, por pedido personalizado.",opts:[["Impresiones",0]],ph:`$5.000 <small class="phs">c/u · 12 o más: $3.000</small>`,mock:"fan",arts:[16,21,3],multi:30,real:"img/real/ilustraciones",realTxt:"Foto real de las postales"},
+ {id:"lamina",cat:"laminas",name:"Ilustraciones",desc:"Una ilustración impresa sola, para enmarcar o regalar. Elegís el dibujo y la medida.",opts:[["A5",20000],["A4",25000],["A3",35000]],ol:"Medida",mock:"print",art:2,pick:1,one:1},
+ {id:"cuaderno",cat:"cuadernos",name:"Cuaderno con frases",desc:"Tamaño A5, tapa dura y anillado metálico. Por dentro trae frases al azar y dibujitos en márgenes y esquinas: no hay dos iguales. Podés sumar una dedicatoria. 80 hojas: $33.000.",opts:[["Rayadas",33000],["Lisas",33000],["Punteadas",33000]],ol:"Hojas",ex:EXH,mock:"book",art:0,pick:1,inner:1,tag:"Más pedido",real:"img/real/cuaderno",realTxt:"Foto real de un cuaderno terminado"},
+ {id:"agenda",cat:"agendas",name:"Agenda 2027 ilustrada",desc:"Agenda 2027 en preventa, con entrega desde enero. Tamaño A5, tapa dura y anillado metálico. Elegís la portada, el diseño interior y el papel.",opts:[["Semanal",35000],["Diaria",35000]],ol:"Diseño interior",ex:EXA,mock:"agenda",art:11,pick:1,tag:"Preventa",pre:1},
  /* ocultos hasta tener precio y medidas: borrar hidden:1 para mostrarlos */
- {id:"lamina",cat:"laminas",name:"Lámina impresa",desc:"Ilustración impresa en papel de alto gramaje, lista para enmarcar.",opts:[["A4",9000],["A3",15000]],ol:"Tamaño",mock:"print",art:2,pick:1,hidden:1},
- {id:"cuadro",cat:"cuadros",name:"Cuadro enmarcado",desc:"Lámina con paspartú y marco negro, lista para colgar.",opts:[["A4",35000],["A3",55000]],ol:"Tamaño",mock:"frame",art:9,pick:1,hidden:1},
- {id:"pedido",cat:"pedido",name:"Pedido personalizado",desc:"Una agenda, un cuaderno o ilustraciones impresas pensados para vos: portada, frases y dedicatoria a tu gusto.",opts:[["A coordinar",0]],pt:"Precio a coordinar",mock:"custom"}
+ {id:"cuadro",cat:"cuadros",name:"Cuadro enmarcado",desc:"Lámina con paspartú y marco negro, lista para colgar.",opts:[["A4",35000],["A3",55000]],ol:"Tamaño",mock:"frame",art:9,pick:1,hidden:1}
 ];
 /* ===== utilidades ===== */
 const $=id=>document.getElementById(id);
@@ -685,8 +742,14 @@ const exIdx=(p,name)=>p.ex?p.ex.findIndex(g=>g[0]===name):-1;
 /* cambio de frases: recargo desde $10.000 */
 const FRX=10000;
 const priceOf=(p,opt,ex,fr)=>{const h=exIdx(p,"Cantidad de hojas");const b=h>-1&&ex&&ex[h]===1?0:p.opts[opt][1];return b?b+(fr?FRX:0):0};
+/* agenda 2027: preventa (por pedido, entrega desde enero de 2027) */
+const PRE="Se hace por pedido y se entrega a partir de enero de 2027. Reservala ahora y Alejandra te confirma la fecha por WhatsApp.";
+/* ilustraciones impresas: $5.000 c/u; llevando 12 o más en una misma compra, $3.000 c/u */
+const CPR=[5000,3000],CMIN=12;
+const cUnit=n=>n>=CMIN?CPR[1]:CPR[0];
 const VIS=P.filter(p=>!p.hidden);
-const nn=i=>String(i+1).padStart(2,"0");
+/* Sala 1 se numera por orden dentro de la sala (las obras nuevas se agregan al final de ART) */
+const nn=i=>String(ART.slice(0,i+1).filter(a=>!a[3]).length).padStart(2,"0");
 const lab=i=>{const a=ART[i];return a[3]?a[3]+" · N° "+a[4]:"N° "+nn(i)};
 const full=i=>lab(i);
 const th=i=>"img/t/"+String(i).padStart(2,"0")+".webp", fu=i=>"img/f/"+String(i).padStart(2,"0")+".webp";
@@ -699,7 +762,7 @@ const store=(()=>{let mem={};try{const o=JSON.parse(window.name||"{}");if(o&&o._
 let toastT;const toast=m=>{const t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),2200)};
 const minP=p=>Math.min(...p.opts.map(o=>o[1]));
 const fromP=p=>p.opts.length>1&&new Set(p.opts.map(o=>o[1])).size>1;
-const DIM={A4:"21 × 29,7 cm",A3:"29,7 × 42 cm"},WID={A4:"42%",A3:"56%"};
+const DIM={A5:"14,8 × 21 cm",A4:"21 × 29,7 cm",A3:"29,7 × 42 cm"},WID={A5:"36%",A4:"46%",A3:"60%"};
 function mock(p,art,phrase,sel,opt,ex){
  const im=i=>`<img src="${th(i)}" alt="" loading="lazy">`;
  if(opt==null)opt=0;if(!ex&&p.ex)ex=p.ex.map(()=>0);const ov=p.opts[opt]?.[0];
@@ -715,7 +778,12 @@ function mock(p,art,phrase,sel,opt,ex){
    <button type="button" class="pgclose" data-close-nb>Cerrar cuaderno</button></div>`}
  if(p.mock==="book")return `<div class="obj"><div class="nbk"><div class="pg ${PAT[ov]}${nat}"></div><div class="cv">${cvIn(art)}</div>${rings}</div><span class="dim">Cuaderno A5</span></div>`;
  if(p.mock==="agenda")return `<div class="obj"><div class="nbk ag"><div class="pg ${PAT[ov]}${nat}"></div><div class="cv">${cvIn(art)}</div>${rings}</div><span class="dim">Agenda 2027 · A5</span></div>`;
- if(p.mock==="fan"){const a=[...(sel||(art!=null?[art]:[])),...p.arts].filter((v,k,x)=>x.indexOf(v)===k).slice(0,3);return `<div class="cards"><div class="env"><span>${typeof ex==="number"?ex+(ex===1?" ilustración":" ilustraciones"):"ilustraciones"}</span></div><div class="fan">${a.map(im).join("")}</div></div>`}
+ if(p.mock==="fan"&&phrase==="detail"){const f=(sel&&sel[0]!=null)?sel[0]:p.arts[0],n=typeof ex==="number"?ex:1;
+  return `<div class="pcx"><div class="pcs"><div class="pcd pcf"><img src="${th(f)}" alt=""></div><small>Frente</small></div>
+  <div class="pcs"><div class="pcw"><div class="pcd pcb"><div class="pcl"></div><div class="pcr"><span class="stamp">Estampilla</span><span class="para">Para:</span></div><span class="pcft">${esc(lab(f))} · Atlas de lo invisible · Alejandra Stassi</span></div>
+  <span class="dmh">10,5 cm</span><span class="dmv"><b>14,8 cm</b></span></div><small>Dorso para escribir</small></div>
+  <span class="pcz">A6 · 10,5 × 14,8 cm${n>1?` · ${n} postales`:""}</span></div>`}
+ if(p.mock==="fan"){const a=[...(sel||(art!=null?[art]:[])),...p.arts].filter((v,k,x)=>x.indexOf(v)===k).slice(0,3);return `<div class="cards"><div class="env"><span>${typeof ex==="number"?ex+(ex===1?" postal":" postales"):"postales"}</span></div><div class="fan">${a.map(im).join("")}</div></div>`}
  if(p.mock==="print")return `<div class="obj"><div class="prt" style="--w:${WID[ov]}">${im(art)}</div><span class="dim">${ov} · ${DIM[ov]}</span></div>`;
  if(p.mock==="frame")return `<div class="obj"><div class="hk" style="--w:${WID[ov]}"><div class="frm">${im(art)}</div></div><span class="dim">${ov} · ${DIM[ov]} con marco</span></div>`;
  return `<div class="cus">tu idea,<br>hecha a mano</div>`;
@@ -727,9 +795,9 @@ $("track").innerHTML=[...HW,...HW].map((i,k)=>`<button class="hang" data-art="${
 /* ===== tienda ===== */
 function renderShop(){
  $("pgrid").innerHTML=VIS.map(p=>`<article class="pc" data-p="${p.id}" tabindex="0" aria-label="${esc(p.name)}">
-  <div class="pv">${p.tag?`<span class="tag ${p.tag==="Nueva"?"s":""}">${p.tag}</span>`:""}${mock(p,p.mock==="fan"?null:p.art,PH[0])}</div>
+  <div class="pv">${p.tag?`<span class="tag ${p.tag==="Nueva"||p.tag==="Preventa"?"s":""}">${p.tag}</span>`:""}${mock(p,p.mock==="fan"?null:p.art,PH[0])}${p.real?`<button type="button" class="realb" data-real="${p.id}" aria-label="Ver foto real de ${esc(p.name)}"><img src="${p.real}-mini.webp" alt="" loading="lazy"><span>Foto real</span></button>`:""}</div>
   <h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>
-  <div class="prow"><span class="price">${p.pt?`<small style="font-size:15px">${p.pt}</small>`:(fromP(p)?"<small>desde </small>":"")+money(minP(p))}</span><button class="btn" data-p="${p.id}">${p.mock==="custom"?"Pedir":"Elegir"}</button></div></article>`).join("");
+  <div class="prow"><span class="price">${p.ph?p.ph:p.pt?`<small style="font-size:15px">${p.pt}</small>`:(fromP(p)?"<small>desde </small>":"")+money(minP(p))}</span><button class="btn" data-p="${p.id}">${p.mock==="custom"?"Pedir":"Elegir"}</button></div></article>`).join("");
 }
 /* por dibujo */
 const card=i=>`<button class="dc" data-d="${i}" aria-label="Elegir objeto para ${esc(full(i))}"><div class="ph"><img src="${th(i)}" alt="" loading="lazy" width="${ART[i][0]}" height="${ART[i][1]}"></div><small>${ART[i][3]?`<b>${ART[i][3]}</b> · N° ${ART[i][4]}`:`<b>N° ${nn(i)}</b>`}</small></button>`;
@@ -742,12 +810,12 @@ $("mP").onclick=()=>setMode(false);$("mD").onclick=()=>setMode(true);
 const PICK=VIS.filter(p=>p.pick||p.multi);
 function openPick(i){
  $("pkT").textContent=full(i);$("pkI").src=th(i);$("pkI").alt=full(i);
- $("pkO").innerHTML=PICK.map(p=>`<button data-pk="${p.id}"><div class="pv">${mock(p,i,p.phrase?PH[0]:"",p.multi?[i]:null)}</div><b>${esc(p.name)}</b><small>${p.pt||(fromP(p)?"desde ":"")+money(minP(p))}</small>${p.multi?"<small>De 1 a 15, a elección</small>":""}</button>`).join("");
+ $("pkO").innerHTML=PICK.map(p=>`<button data-pk="${p.id}"><div class="pv">${mock(p,i,p.phrase?PH[0]:"",p.multi?[i]:null)}</div><b>${esc(p.name)}</b><small>${p.multi?"Tamaño A6":p.pt||(fromP(p)?"desde ":"")+money(minP(p))}</small>${p.multi?"<small>$5.000 c/u · 12 o más: $3.000</small>":""}</button>`).join("");
  $("pkO").dataset.sel=i;openLayer($("pick"));
 }
 $("dgrid").onclick=e=>{const b=e.target.closest("[data-d]");if(b)openPick(+b.dataset.d)};
 $("pkO").onclick=e=>{const b=e.target.closest("[data-pk]");if(b)openDet(b.dataset.pk,+$("pkO").dataset.sel)};
-$("pgrid").onclick=e=>{const c=e.target.closest("[data-p]");if(!c)return;const p=P.find(x=>x.id===c.dataset.p);
+$("pgrid").onclick=e=>{const rb=e.target.closest("[data-real]");if(rb){openDet(rb.dataset.real,undefined,1);return}const c=e.target.closest("[data-p]");if(!c)return;const p=P.find(x=>x.id===c.dataset.p);
  if(p.mock==="custom"){openCus();return}
   openDet(p.id)};
 $("pgrid").onkeydown=e=>{if(e.key==="Enter"&&e.target.classList.contains("pc"))e.target.click()};
@@ -764,46 +832,54 @@ const multiMode=()=>!!D.p.multi||D.cm==="each";
 const target=()=>D.p.multi?D.n:D.qty;
 function renderArts(){const p=D.p,m=multiMode();
  $("dArtW").hidden=!(p.multi||(p.pick&&D.cm!=="rand"));
- $("dArtH").textContent=p.multi?"Elegí el dibujo de cada ilustración":m?"Elegí la portada de cada una":"Ilustración";
+ $("dArtH").textContent=p.multi?"Elegí el dibujo de cada postal":m?"Elegí la portada de cada una":"Ilustración";
  $("dArts").classList.toggle("grid",m);$("dMulti").hidden=!m;$("dCount").textContent="";
- $("dArts").innerHTML=ART.map((a,i)=>(i===0?`<p class="ah"><b>Sala 1</b><span> · El inicio</span></p>`:i===s2[0]?`<p class="ah"><b>Sala 2</b><span> · Frecuencias alquímicas</span></p>`:"")+`<button data-a="${i}" aria-pressed="${m?D.sel.includes(i):i===D.art}" aria-label="${esc(full(i))}"><img src="${th(i)}" alt="" loading="lazy"><span></span></button>`).join("");
+ $("dArts").innerHTML=[...s1,...s2].map(i=>[ART[i],i]).map(([a,i])=>(i===s1[0]?`<p class="ah"><b>Sala 1</b><span> · El inicio</span></p>`:i===s2[0]?`<p class="ah"><b>Sala 2</b><span> · Frecuencias alquímicas</span></p>`:"")+`<button data-a="${i}" aria-pressed="${m?D.sel.includes(i):i===D.art}" aria-label="${esc(full(i))}"><img src="${th(i)}" alt="" loading="lazy"><span></span></button>`).join("");
 }
-function renderCm(){const p=D.p;$("dCmW").hidden=!p.pick;if(!p.pick)return;
+function renderCm(){const p=D.p;$("dCmW").hidden=!p.pick||!!p.one;if(!p.pick||p.one)return;
  if(D.qty===1&&D.cm==="each"){D.cm="same";renderArts()}
  const o=D.qty>1?[["same","Todas la misma portada"],["each","Elegir cada portada"],["rand","Portadas aleatorias"]]:[["same","Elegir portada"],["rand","Portada aleatoria"]];
  $("dCmH").textContent=D.qty>1?`Portadas (${D.qty} unidades)`:"Portada";
  $("dCm").innerHTML=o.map(x=>`<button type="button" class="chip alt" data-cm="${x[0]}" aria-pressed="${x[0]===D.cm}">${x[1]}</button>`).join("")+(D.cm==="rand"?`<p class="fine" style="width:100%;margin:.3rem 0 0">Alejandra elige ${D.qty>1?"las portadas":"la portada"} al azar entre sus dibujos.</p>`:"");
 }
-function openDet(id,art){
- const p=P.find(x=>x.id===id);D={p,opt:0,qty:1,art:art??p.art,cm:"same",fr:0,frTxt:"",ded:"",sel:p.multi?(art!=null?[art]:[]):[],n:10,ex:p.ex?p.ex.map(()=>0):null};
- $("dName").textContent=p.name;$("dDesc").textContent=p.desc;
+function openDet(id,art,real){
+ const p=P.find(x=>x.id===id);D={p,opt:0,qty:1,art:art??p.art,cm:"same",fr:0,frTxt:"",ded:"",sel:p.multi?(art!=null?[art]:[]):[],n:10,real:real?1:0,ex:p.ex?p.ex.map(()=>0):null};
+ $("dName").textContent=p.name;$("dDesc").textContent=p.desc;$("dPre").hidden=!p.pre;$("dPre").querySelector("span").textContent=PRE;$("dOth").hidden=!p.multi;
  $("dOpts").innerHTML=p.opts.length>1?`<h4>${esc(p.ol)}</h4><div class="seg">${p.opts.map((o,k)=>`<button class="chip" data-o="${k}" aria-pressed="${k===0}">${esc(o[0])}${fromP(p)?` · ${money(o[1])}`:""}</button>`).join("")}</div>`:"";
  if(p.ex)$("dOpts").innerHTML+=p.ex.map((g,gi)=>`<h4>${g[0]}</h4><div class="seg">${g[1].map((v,k)=>`<button class="chip" data-g="${gi}" data-v="${k}" aria-pressed="${k===0}">${v}${g[0]==="Cantidad de hojas"&&k===1?" · precio a confirmar":""}</button>`).join("")}</div>`).join("");
- if(p.multi)$("dOpts").innerHTML=`<h4><label for="dNum">Cantidad de ilustraciones</label></h4><select class="field sel" id="dNum">${Array.from({length:15},(x,k)=>`<option value="${k+1}" ${k+1===D.n?"selected":""}>${k+1} ${k?"ilustraciones":"ilustración"}</option>`).join("")}</select>`;
+ if(p.multi)$("dOpts").innerHTML=`<h4><label for="dNum">Cantidad de postales</label></h4><select class="field sel" id="dNum" style="width:100%">${Array.from({length:p.multi},(x,k)=>`<option value="${k+1}" ${k+1===D.n?"selected":""}>${k+1} ${k?"postales":"postal"}</option>`).join("")}</select>`;
  $("dInW").hidden=!p.inner;
  renderArts();
  if(p.inner){$("dFrIn").value="";$("dDed").value="";phCount();$("dFr").querySelectorAll("[data-fr]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.fr==="0"))}
  drawDet();openLayer($("det"));
- if(p.pick)setTimeout(()=>$("dArts").querySelector('[aria-pressed="true"]')?.scrollIntoView({inline:"center",block:"nearest"}),80);
+ if(p.pick&&!D.real)setTimeout(()=>$("dArts").querySelector('[aria-pressed="true"]')?.scrollIntoView({inline:"center",block:"nearest"}),80);
 }
 function drawDet(){const p=D.p,T=target();
  if(D.cm==="each"&&D.sel.length>T)D.sel=D.sel.slice(0,T);
  renderCm();const m=multiMode();
  const cover=D.cm==="rand"?null:D.cm==="each"?(D.sel[0]??D.art):D.art;
- $("dMock").classList.toggle("open",!!(p.inner&&D.open));
- $("dMock").innerHTML=mock(p,cover,p.inner?(D.open?"open":"detail"):"",p.multi?D.sel:null,D.opt,p.multi?D.n:D.ex);
+ $("dVw").hidden=!p.real;$("dVw").querySelectorAll("[data-vw]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.vw===D.real));
+ $("dMock").classList.toggle("open",!!(p.inner&&D.open));$("dMock").classList.toggle("isreal",!!(p.real&&D.real));
+ $("dMock").innerHTML=p.real&&D.real?`<figure class="real"><img src="${p.real}.webp" alt="${esc(p.realTxt)}"><figcaption>${esc(p.realTxt)}</figcaption></figure>`:mock(p,cover,p.inner?(D.open?"open":"detail"):p.multi?"detail":"",p.multi?D.sel:null,D.opt,p.multi?D.n:D.ex);
  let miss="";
  if(m){const n=D.sel.length,f=T-n;$("dArts").querySelectorAll("[data-a]").forEach(b=>{const k=D.sel.indexOf(+b.dataset.a);b.setAttribute("aria-pressed",k>-1);b.querySelector("span").textContent=k>-1?k+1:""});
   $("dCount").textContent=`${n} de ${T}`;$("dCount").classList.toggle("ok",!f);
   if(f)miss=`Elegí ${f} ${p.multi?(f===1?"dibujo más":"dibujos más"):(f===1?"portada más":"portadas más")}`}
  if(!miss&&p.inner&&D.fr&&D.frTxt.trim().length<5)miss="Contá qué frases querés";
- $("dAdd").disabled=!!miss;$("dAdd").textContent=miss||"Agregar al pedido";
- {const u=priceOf(p,D.opt,D.ex,D.fr);$("dPrice").textContent=u?(D.fr?"desde ":"")+money(u*D.qty):(p.pt||"Precio a confirmar")}
+ $("dAdd").disabled=!!miss;$("dAdd").textContent=miss||(p.pre?"Reservar agenda":"Agregar al pedido");
+ if(p.multi){const tot=D.n,u=cUnit(tot),f=CMIN-tot,dis=f<=0;
+  $("dPrice").innerHTML=`<span class="pnow">${money(u*D.n)}</span>${dis?`<s class="pold">${money(CPR[0]*D.n)}</s>`:""}
+  <div class="tiers"><div class="tier${dis?"":" on"}"><b>$5.000</b><small>c/u · de 1 a 11</small></div><div class="tier${dis?" on":""}"><b>$3.000</b><small>c/u · 12 o más</small>${dis?`<i>Aplicado</i>`:""}</div></div>
+  <div class="prog" aria-hidden="true"><i style="width:${Math.min(tot/CMIN,1)*100}%"></i></div>
+  <span class="dhint${dis?" ok":""}">${dis?`Ahorrás ${money((CPR[0]-CPR[1])*D.n)}.`:`Sumá ${f===1?"1 más":f+" más"} y pagás $3.000 cada una.`}</span>`}
+ else{const u=priceOf(p,D.opt,D.ex,D.fr);$("dPrice").textContent=u?(D.fr?"desde ":"")+money(u*D.qty):(p.pt||"Precio a confirmar")}
  $("dFrW").hidden=!D.fr;$("qv").textContent=D.qty;
  $("dArtL").textContent=p.pick&&D.cm==="same"?full(D.art):"";
- $("dAsk").href=p.multi?wa(`¡Hola Alejandra!\n🛒 *Consulta desde la tienda*\n\n🔹 *Ilustraciones impresas*\n    ▸ Cantidad: ${D.n} ${D.n===1?"ilustración":"ilustraciones"}`+(D.sel.length?`\n`+cardsTxt(D.sel).join("\n"):"")+`\n\n¿Me contás precio, medidas y tiempos de entrega?`)
-  :wa(`¡Hola Alejandra!\n🛒 *Consulta desde la tienda*\n\n🔹 *${p.name}*${p.pick?"\n"+coverTxt({cm:D.cm,art:D.art,sel:D.sel,qty:D.qty}):""}\n    ▸ Cantidad: ${D.qty}\n\n¿Está disponible?`);
+ $("dAsk").href=p.multi?wa(`¡Hola Alejandra!\n🛒 *Consulta desde la tienda*\n\n🔹 *Postales*\n    ▸ Cantidad: ${D.n} ${D.n===1?"postal":"postales"}`+(D.sel.length?`\n`+cardsTxt(D.sel).join("\n"):"")+`\n    ▸ Tamaño: A6\n\n¿Están disponibles?`)
+  :wa(`¡Hola Alejandra!\n🛒 *Consulta desde la tienda*\n\n🔹 *${p.name}*${p.one?"\n    ▸ Dibujo: "+full(D.art)+"\n    ▸ Medida: "+p.opts[D.opt][0]:p.pick?"\n"+coverTxt({cm:D.cm,art:D.art,sel:D.sel,qty:D.qty}):""}\n    ▸ Cantidad: ${D.qty}\n\n¿Está disponible?`);
 }
+$("dOthB").onclick=()=>openCus("Postales");
+$("dVw").onclick=e=>{const b=e.target.closest("[data-vw]");if(!b)return;D.real=+b.dataset.vw;D.open=false;drawDet()};
 $("dMock").addEventListener("click",e=>{const t=e.target;
  if(t.closest("[data-open]")){D.open=true;D.pg=0;drawDet();return}
  const g=t.closest("[data-pg]");if(g){D.pg=Math.max(0,Math.min(2,(D.pg||0)+ +g.dataset.pg));drawDet();return}
@@ -827,7 +903,7 @@ $("dDed").addEventListener("paste",e=>{const t=(e.clipboardData||window.clipboar
 $("dDed").oninput=e=>{phCount();D.ded=e.target.value};
 $("qm").onclick=()=>{D.qty=Math.max(1,D.qty-1);drawDet()};$("qp").onclick=()=>{D.qty=Math.min(20,D.qty+1);drawDet()};
 $("dAdd").onclick=()=>{if($("dAdd").disabled)return;const p=D.p,each=p.pick&&D.cm==="each";
- addItem(p,{opt:D.opt,ex:D.ex?[...D.ex]:null,qty:D.qty,cm:p.pick?D.cm:null,art:p.pick&&D.cm==="same"?D.art:null,fr:p.inner?D.fr:null,frTxt:p.inner&&D.fr?D.frTxt.trim():"",ded:p.inner?D.ded.trim():"",sel:p.multi||each?[...D.sel]:null});closeLayer()};
+ addItem(p,{opt:D.opt,ex:D.ex?[...D.ex]:null,qty:D.qty,cm:p.pick&&!p.one?D.cm:null,art:p.pick&&D.cm==="same"?D.art:null,fr:p.inner?D.fr:null,frTxt:p.inner&&D.fr?D.frTxt.trim():"",ded:p.inner?D.ded.trim():"",sel:p.multi||each?[...D.sel]:null});closeLayer()};
 const rnd=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 $("dMulti").onclick=e=>{const b=e.target.closest("[data-fill]");if(!b)return;const f=b.dataset.fill,all=ART.map((a,i)=>i);
  if(f==="clear")D.sel=[];
@@ -845,10 +921,12 @@ function addItem(p,o){
  saveCart();toast("Agregado a tu pedido");const b=$("cartBtn");b.classList.remove("bump");void b.offsetWidth;b.classList.add("bump");
 }
 const itemP=c=>P.find(p=>p.id===c.id);
-const uP=c=>priceOf(itemP(c),c.opt,c.ex,c.fr);
+const cardsIn=()=>cart.filter(c=>itemP(c).multi).reduce((s,c)=>s+(c.sel||[]).length*c.qty,0);
+const cN=c=>(c.sel||[]).length;
+const uP=c=>itemP(c).multi?cUnit(cN(c))*cN(c):priceOf(itemP(c),c.opt,c.ex,c.fr);
 const pTxt=c=>{const u=uP(c);return u?(c.fr?"desde ":"")+money(u*c.qty):isCus(c)?"A coordinar":"A confirmar"};
 const exV=c=>{const p=itemP(c);return p.ex&&c.ex?p.ex.map((g,i)=>g[1][c.ex[i]]):[]};
-function lineKV(c){const p=itemP(c),o=p.opts[c.opt],kv=[];if(p.opts.length>1)kv.push([p.ol,o[0]]);else if(o[1])kv.push(["Formato",o[0]]);if(c.sel&&!c.cm)kv.push(["Cantidad de ilustraciones",String(c.sel.length)]);if(p.ex&&c.ex)p.ex.forEach((g,i)=>kv.push([g[0],g[1][c.ex[i]]]));if(c.ops)c.ops.forEach(x=>kv.push(x));if(c.cov==="pers")kv.push(["Portada","dibujo personalizado"]);if(c.cm==="rand")kv.push(["Portada","sorpresa (aleatoria)"]);if(c.art!=null)kv.push([c.cm?(c.qty>1?"Portada (todas iguales)":"Portada"):"Dibujo",full(c.art)]);if(c.sel)kv.push([c.cm?"Portadas":"Dibujos",c.sel.map(lab).join(c.cm?" · ":", ")]);if(c.kind)kv.push(["Tipo",c.kind]);if(c.notes)kv.push(["Idea",c.notes]);if(c.fr!=null)kv.push(["Frases del interior",c.fr?"Cambiar frases (recargo desde $10.000)":"Al azar"]);if(c.frTxt)kv.push(["Frases pedidas",c.frTxt]);if(c.ded)kv.push(["Dedicatoria",`“${c.ded}”`]);return kv}
+function lineKV(c){const p=itemP(c),o=p.opts[c.opt],kv=[];if(p.pre&&!c.kind)kv.push(["Preventa","entrega a partir de enero de 2027"]);if(p.opts.length>1)kv.push([p.ol,o[0]]);else if(o[1])kv.push(["Formato",o[0]]);if(c.sel&&!c.cm){kv.push(["Cantidad de postales",String(c.sel.length)]);kv.push(["Precio por postal",money(cUnit(cN(c)))+(cN(c)>=CMIN?" (12 o más)":"")])}if(p.ex&&c.ex)p.ex.forEach((g,i)=>kv.push([g[0],g[1][c.ex[i]]]));if(c.ops)c.ops.forEach(x=>kv.push(x));if(c.cov==="pers")kv.push(["Portada","dibujo personalizado"]);if(c.cm==="rand")kv.push(["Portada","sorpresa (aleatoria)"]);if(c.art!=null)kv.push([c.cm?(c.qty>1?"Portada (todas iguales)":"Portada"):"Dibujo",full(c.art)]);if(c.sel)kv.push([c.cm?"Portadas":"Dibujos",c.sel.map(lab).join(c.cm?" · ":", ")]);if(c.kind)kv.push(["Tipo",c.kind]);if(c.notes)kv.push(["Idea",c.notes]);if(c.fr!=null)kv.push(["Frases del interior",c.fr?"Cambiar frases (recargo desde $10.000)":"Al azar"]);if(c.frTxt)kv.push(["Frases pedidas",c.frTxt]);if(c.ded)kv.push(["Dedicatoria",`“${c.ded}”`]);return kv}
 const own=c=>!!c.fr;
 const isCus=c=>!!c.kind;
 const lineTxt=c=>lineKV(c).map(k=>k[0]+": "+k[1]);
@@ -858,7 +936,7 @@ function renderCart(){
  const tot=cart.reduce((s,c)=>s+uP(c)*c.qty,0);
  $("cartTot").textContent=totTxt();
  $("cartForm").hidden=!cart.length;$("cartFt").hidden=!cart.length;
- $("cartList").innerHTML=cart.length?cart.map((c,k)=>{const p=itemP(c);const img=c.art!=null?c.art:(c.sel?c.sel[0]:p.arts?p.arts[0]:null);return `<div class="ci">${img==null?'<div class="cimg"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 26 22 10l4 4-16 16H6z"/><path d="m19 13 4 4"/></svg></div>':`<img src="${th(img)}" alt="">`}<div><b>${esc(p.name)}</b>${lineTxt(c).map(t=>`<small>${esc(t)}</small>`).join("")}${c.cm==="each"?`<small>${c.qty} unidades, una por portada</small>`:`<div class="qty"><button data-q="${k}" data-d="-1" aria-label="Uno menos">−</button><span>${c.qty}</span><button data-q="${k}" data-d="1" aria-label="Uno más">+</button></div>`}</div><div style="text-align:right"><div class="price" style="font-size:16px">${pTxt(c)}</div><button class="rm" data-rm="${k}">Quitar</button></div></div>`}).join(""):`<div class="empty"><p class="note" style="font-size:28px">todavía está vacío</p><p>Elegí un producto o un dibujo en la tienda.</p><a class="btn" href="#tienda" data-close2>Ir a la tienda</a></div>`;
+  $("cartList").innerHTML=(cart.length?cart.map((c,k)=>{const p=itemP(c);const img=c.art!=null?c.art:(c.sel?c.sel[0]:p.arts?p.arts[0]:null);return `<div class="ci">${img==null?'<div class="cimg"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 26 22 10l4 4-16 16H6z"/><path d="m19 13 4 4"/></svg></div>':`<img src="${th(img)}" alt="">`}<div><b>${esc(p.name)}</b>${lineTxt(c).map(t=>`<small>${esc(t)}</small>`).join("")}${c.cm==="each"?`<small>${c.qty} unidades, una por portada</small>`:`<div class="qty"><button data-q="${k}" data-d="-1" aria-label="Uno menos">−</button><span>${c.qty}</span><button data-q="${k}" data-d="1" aria-label="Uno más">+</button></div>`}</div><div style="text-align:right"><div class="price" style="font-size:16px">${pTxt(c)}</div><button class="rm" data-rm="${k}">Quitar</button></div></div>`}).join(""):`<div class="empty"><p class="note" style="font-size:28px">todavía está vacío</p><p>Elegí un producto o un dibujo en la tienda.</p><a class="btn" href="#tienda" data-close2>Ir a la tienda</a></div>`);
  buildMsg();
 }
 /* Mensaje: emojis de un solo código (sin el selector invisible FE0F, que WhatsApp mostraba como signo raro) */
@@ -870,7 +948,7 @@ function cardsTxt(sel){sel=[...sel].sort((x,y)=>x-y);const a=sel.filter(i=>!ART[
 function innerTxt(c){const L=[];
  if(c.fr===0)L.push(`    ▸ Frases del interior: al azar`);
  if(c.fr===1)L.push(`    ✨ *CAMBIO DE FRASES (personalizado)*`,`    _${c.frTxt||"a definir por chat"}_`,`    ▸ Recargo desde $10.000, según cuánto se personalice`);
- if(c.ded)L.push(`    ✨ *Dedicatoria escrita por el cliente:*`,`    _"${c.ded}"_`,`    ▸ Copiar tal cual`);
+ if(c.ded)L.push(`    ✨ *${c.kind==="Postales"?"Carta o dedicatoria para el dorso":"Dedicatoria escrita por el cliente"}:*`,`    _"${c.ded}"_`,`    ▸ Copiar tal cual`);
  return L}
 function orderCode(){const d=new Date(),z=x=>String(x).padStart(2,"0");return z(d.getDate())+z(d.getMonth()+1)+"-"+z(d.getHours())+z(d.getMinutes())}
 function buildMsg(){
@@ -880,19 +958,20 @@ function buildMsg(){
  const ord=[...new Set(shop0.map(c=>c.id))],shop=ord.flatMap(id=>shop0.filter(c=>c.id===id));
  let k=0;
  const shopTxt=shop.map(c=>{const p=itemP(c),o=p.opts[c.opt][0];k++;
-  const opts=[p.opts.length>1?o:"",...exV(c),c.sel&&!c.cm?c.sel.length+(c.sel.length===1?" ilustración":" ilustraciones"):""].filter(Boolean);
+  const opts=[p.opts.length>1?o:"",...exV(c),c.sel&&!c.cm?c.sel.length+(c.sel.length===1?" postal":" postales"):""].filter(Boolean);
   const L=[`🔹 *${k}. ${p.name}*`+(opts.length?` · ${opts.join(" · ")}`:"")];
   if(c.cm)L.push(coverTxt(c));else if(c.art!=null)L.push(`    ▸ Dibujo: ${full(c.art)}`);
   if(c.sel&&!c.cm)L.push(...cardsTxt(c.sel));
+  if(p.pre)L.push(`    📅 *PREVENTA:* se hace por pedido, entrega a partir de enero de 2027`);
   L.push(...innerTxt(c));
   L.push(`    ▸ Cantidad: ${c.qty} · *${pTxt(c)}*`);
   return L.join("\n")});
- const cusTxt=cus.map(c=>{k++;return [`🔸 *${k}. ${({Cuaderno:"Cuaderno personalizado",Agenda:"Agenda personalizada",Ilustraciones:"Ilustraciones personalizadas"})[c.kind]||"Pedido personalizado (otro)"}*${c.qty>1?` · x${c.qty}`:""}`]
+ const cusTxt=cus.map(c=>{k++;return [`🔸 *${k}. ${({Cuaderno:"Cuaderno personalizado",Agenda:"Agenda personalizada",Postales:"Postales personalizadas"})[c.kind]||"Pedido personalizado (otro)"}*${c.qty>1?` · x${c.qty}`:""}`]
   .concat(c.notes?[`    ▸ *Idea:* _${c.notes}_`]:[])
   .concat(c.cov==="pers"?[`    ▸ Portada: dibujo personalizado`]:c.cm?[coverTxt(c)]:[])
   .concat((c.ops||[]).map(o=>`    ▸ ${o[0]}: ${o[1]}`)).concat(innerTxt(c)).join("\n")});
  const note=$("fNote").value.trim();
- const flags=[cus.length?"✨ *Incluye pedido personalizado*":"",cart.some(c=>c.fr)?"✨ *Incluye CAMBIO DE FRASES (recargo desde $10.000)*":"",cart.some(c=>c.ded)?"✨ *Incluye dedicatoria escrita por el cliente*":"",cart.some(c=>c.cm==="rand")?"🎲 *Incluye PORTADA SORPRESA*":""].filter(Boolean);
+ const flags=[cus.length?"✨ *Incluye pedido personalizado*":"",cart.some(c=>c.fr)?"✨ *Incluye CAMBIO DE FRASES (recargo desde $10.000)*":"",cart.some(c=>c.ded)?"✨ *Incluye dedicatoria escrita por el cliente*":"",cart.some(c=>c.cm==="rand")?"🎲 *Incluye PORTADA SORPRESA*":"",cart.some(c=>!c.kind&&itemP(c).pre)?"📅 *Incluye reserva de AGENDA 2027 (preventa, entrega desde enero de 2027)*":""].filter(Boolean);
  const L=["*NUEVO PEDIDO · Atlas de lo invisible*",`Pedido N° ${orderCode()} · ${n} ${n===1?"producto":"productos"}`];
  if(flags.length)L.push("",...flags);
  L.push(RULE);
@@ -950,15 +1029,15 @@ document.addEventListener("keydown",e=>{if(!layer)return;if(e.key==="Escape")clo
 /* ===== WhatsApp general ===== */
 $("fab").href=$("ftWa").href=wa("¡Hola Alejandra! 👋\nVi tu tienda *Atlas de lo invisible* y quería consultarte:");document.querySelectorAll(".waLink").forEach(a=>a.href=$("fab").href);
 /* ===== pedido personalizado ===== */
-const CU=[["Cuaderno","Portada, frases y dedicatoria"],["Agenda","Portada y dedicatoria"],["Ilustraciones","Impresas, con dibujos a pedido"],["Otro","Explicame lo que querés hacer"]];
+const CU=[["Cuaderno","Portada, frases y dedicatoria"],["Agenda","Portada y dedicatoria"],["Postales","Otras medidas, con carta en el dorso"],["Otro","Explicame lo que querés hacer"]];
 const FRG=["Frases del interior",["Al azar","Cambiar frases (desde +$10.000)"]];
-const CUX={Agenda:[["Diseño interior",["Semanal","Diaria"]],...EXA],Cuaderno:[["Hojas",["Rayadas","Lisas","Punteadas"]],...EXH,FRG],Ilustraciones:[["Cantidad de ilustraciones",Array.from({length:15},(x,k)=>(k+1)+(k?" ilustraciones":" ilustración"))]]};
-const CUNOTE={Agenda:"Agenda 2027 A5, tapa dura y anillado metálico.",Cuaderno:"Cuaderno A5, tapa dura y anillado metálico. Trae frases al azar y dibujitos en márgenes y esquinas.",Ilustraciones:"Ilustraciones impresas. El tamaño está sujeto a disponibilidad, en las medidas estándar de este tipo de impresiones."};
+const CUX={Agenda:[["Diseño interior",["Semanal","Diaria"]],...EXA],Cuaderno:[["Hojas",["Rayadas","Lisas","Punteadas"]],...EXH,FRG],Postales:[["Medida",["A6 · 10,5 × 14,8 cm","A5 · 14,8 × 21 cm","A4 · 21 × 29,7 cm"]],["Cantidad de postales",Array.from({length:15},(x,k)=>(k+1)+(k?" postales":" postal"))]]};
+const CUNOTE={Agenda:"Agenda 2027 A5, tapa dura y anillado metálico. Preventa: se hace por pedido y se entrega a partir de enero de 2027.",Cuaderno:"Cuaderno A5, tapa dura y anillado metálico. Trae frases al azar y dibujitos en márgenes y esquinas.",Postales:"Postales en A6, A5 o A4, con espacio en el dorso para una carta o dedicatoria. El precio varía según la medida."};
 const DICE='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.3" fill="currentColor"/><circle cx="16" cy="8" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="8" cy="16" r="1.3" fill="currentColor"/><circle cx="16" cy="16" r="1.3" fill="currentColor"/></svg>';
 let C={},CUN=0;
 const GC=$("gCu");
 const hasCov=()=>C.kind==="Cuaderno"||C.kind==="Agenda";
-const hasDed=hasCov;
+const hasDed=()=>hasCov()||C.kind==="Postales";
 const hasFR=()=>!!CUX[C.kind]&&CUX[C.kind].includes(FRG);
 const cuFr=()=>hasFR()&&C.x&&C.x[CUX[C.kind].indexOf(FRG)]===1;
 const cuOps=()=>CUX[C.kind]&&C.x?CUX[C.kind].filter(x=>x!==FRG).map(x=>[x[0],x[1][C.x[CUX[C.kind].indexOf(x)]]]):[];
@@ -967,7 +1046,7 @@ function cuCovMiss(){if(!hasCov()||C.cov!=="cat")return "";if(cuEach()){const f=
 function cuMiss(){if(!C.kind)return "Elegí una opción";if($("cuN").value.trim().length<10)return "Contame tu idea para seguir";
  if(cuFr()&&(C.frTxt||"").trim().length<5)return "Contá qué frases querés";return cuCovMiss()}
 function cuArtsHTML(){const m=cuEach();
- return `${m?`<p class="fine" style="margin:0">Elegí una portada por unidad · <b id="cuCnt">${C.sel.length} de ${C.qty}</b></p>`:""}<div class="arts${m?" grid":""}" id="cuArts">${ART.map((a,i)=>(i===0?`<p class="ah"><b>Sala 1</b><span> · El inicio</span></p>`:i===s2[0]?`<p class="ah"><b>Sala 2</b><span> · Frecuencias alquímicas</span></p>`:"")+`<button type="button" data-ca="${i}" aria-pressed="${m?C.sel.includes(i):i===C.art}" aria-label="${esc(full(i))}"><img src="${th(i)}" alt="" loading="lazy"><span>${m&&C.sel.includes(i)?C.sel.indexOf(i)+1:""}</span></button>`).join("")}</div>${!m&&C.art!=null?`<p class="alab" style="margin:0">${full(C.art)}</p>`:""}`}
+ return `${m?`<p class="fine" style="margin:0">Elegí una portada por unidad · <b id="cuCnt">${C.sel.length} de ${C.qty}</b></p>`:""}<div class="arts${m?" grid":""}" id="cuArts">${[...s1,...s2].map(i=>[ART[i],i]).map(([a,i])=>(i===s1[0]?`<p class="ah"><b>Sala 1</b><span> · El inicio</span></p>`:i===s2[0]?`<p class="ah"><b>Sala 2</b><span> · Frecuencias alquímicas</span></p>`:"")+`<button type="button" data-ca="${i}" aria-pressed="${m?C.sel.includes(i):i===C.art}" aria-label="${esc(full(i))}"><img src="${th(i)}" alt="" loading="lazy"><span>${m&&C.sel.includes(i)?C.sel.indexOf(i)+1:""}</span></button>`).join("")}</div>${!m&&C.art!=null?`<p class="alab" style="margin:0">${full(C.art)}</p>`:""}`}
 /* panel que se abre debajo de la fila del botón elegido: primero la idea, después las opciones */
 function cuXDraw(){const g=CUX[C.kind];
  if(g&&(!C.x||C.x.length!==g.length))C.x=g.map(x=>x[1].length>6?9:0);if(!g)C.x=null;
@@ -988,7 +1067,7 @@ function cuXDraw(){const g=CUX[C.kind];
    ?`<h4 class="cuh"><label for="cuSel">${x[0]}</label></h4><select class="field sel" id="cuSel">${x[1].map((v,k)=>`<option value="${k}" ${C.x[gi]===k?"selected":""}>${v}</option>`).join("")}</select>`
    :`<h4 class="cuh">${x[0]}</h4><div class="seg">${x[1].map((v,k)=>`<button type="button" class="chip" data-xg="${gi}" data-xv="${k}" aria-pressed="${C.x[gi]===k}">${v}</button>`).join("")}</div>`).join("");
   if(cuFr())inner+=`<div class="frbox"><label for="cuFrIn">¿Qué frases querés? <span class="req">*</span></label><textarea class="field" id="cuFrIn" rows="3" maxlength="600" placeholder="Frases de un artista o autor en particular, o todas las tuyas…">${esc(C.frTxt||"")}</textarea><p class="fine" style="margin:0">Recargo desde $10.000, según cuánto se personalice.</p></div>`;
-  if(hasDed())inner+=`<h4 class="cuh"><label for="cuDed">Dedicatoria o frase en el interior (opcional)</label></h4><textarea class="field" id="cuDed" rows="2" maxlength="200" placeholder="Escribila tal cual querés que vaya">${esc(C.ded||"")}</textarea>`;
+  if(hasDed())inner+=`<h4 class="cuh"><label for="cuDed">${C.kind==="Postales"?"Carta o dedicatoria en el dorso (opcional)":"Dedicatoria o frase en el interior (opcional)"}</label></h4><textarea class="field" id="cuDed" rows="${C.kind==="Postales"?3:2}" maxlength="${C.kind==="Postales"?500:200}" placeholder="Escribila tal cual querés que vaya">${esc(C.ded||"")}</textarea>`;
  }
  $("cuHold").append(GC);
  $("cuO").innerHTML=CU.map((c,k)=>`<button type="button" data-k="${c[0]}" aria-pressed="${c[0]===C.kind}" aria-expanded="${c[0]===C.kind}" ${c[0]==="Otro"?'class="ot"':""}><b>${c[0]}</b><small>${c[1]}</small></button>`+(k===rowEnd?`<div class="cupanel">${inner}</div>`:"")).join("");
@@ -998,7 +1077,7 @@ function cuArtsSync(){const m=cuEach();$("cuO").querySelectorAll("[data-ca]").fo
  if($("cuCnt"))$("cuCnt").textContent=`${C.sel.length} de ${C.qty}`;const al=$("cuO").querySelector(".cupanel .alab");if(al&&C.art!=null)al.textContent=full(C.art)}
 function cuDraw(){const n=$("cuN").value.trim(),miss=cuMiss();
  $("cuL").innerHTML=(C.kind==="Otro"?"Explicame lo que querés hacer":"Contame qué querés hacer")+' <span class="req">*</span>';
- $("cuN").placeholder={Cuaderno:"Ej.: un cuaderno con un colibrí en la tapa, en tonos verdes, para regalar…",Agenda:"Ej.: una agenda con flores en la tapa, para mi mamá…",Ilustraciones:"Ej.: ilustraciones con animales del monte, para un cumpleaños…"}[C.kind]||"Contame tu idea: qué es, tamaño, colores, para quién…";
+ $("cuN").placeholder={Cuaderno:"Ej.: un cuaderno con un colibrí en la tapa, en tonos verdes, para regalar…",Agenda:"Ej.: una agenda con flores en la tapa, para mi mamá…",Postales:"Ej.: postales con animales del monte, para un cumpleaños…"}[C.kind]||"Contame tu idea: qué es, tamaño, colores, para quién…";
  $("cuC").textContent=$("cuN").value.length+"/500";
  $("gCu").classList.toggle("bad",!!C.t&&n.length<10);
  $("cqv").textContent=C.qty;
@@ -1006,7 +1085,7 @@ function cuDraw(){const n=$("cuN").value.trim(),miss=cuMiss();
  $("cuDone").hidden=!CUN;$("cuDone").textContent=`Ya sumaste ${CUN} ${CUN===1?"pedido personalizado":"pedidos personalizados"} al carrito. Armá el siguiente o cerrá cuando termines.`;
  askDraw()}
 function cuReset(){C={kind:null,x:null,frTxt:"",ded:"",t:0,qty:1,cov:"pers",cm:"same",art:null,sel:[]};$("cuN").value="";cuXDraw();cuDraw()}
-function openCus(){CUN=0;cuReset();$("cuAsk").hidden=true;$("cuAskBtn").setAttribute("aria-expanded","false");openLayer($("cusS"))}
+function openCus(kind){CUN=0;cuReset();if(kind){C.kind=kind;cuXDraw();cuDraw()}$("cuAsk").hidden=true;$("cuAskBtn").setAttribute("aria-expanded","false");openLayer($("cusS"))}
 function cuItem(){const cov=hasCov()?C.cov:null;
  return {opt:0,qty:C.qty,kind:C.kind,ops:cuOps(),cov,cm:cov==="cat"?(cuEach()?"each":"same"):cov==="rand"?"rand":null,art:cov==="cat"&&!cuEach()?C.art:null,sel:cuEach()?[...C.sel]:null,
   fr:hasFR()?(cuFr()?1:0):null,frTxt:cuFr()?(C.frTxt||"").trim():"",ded:hasDed()?(C.ded||"").trim():"",notes:$("cuN").value.trim()}}

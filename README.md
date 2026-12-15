@@ -7,6 +7,7 @@ Tienda web de las ilustraciones de Alejandra Stassi: agendas, cuadernos con fras
 - `index.html`: la página completa (diseño, textos, tienda, carrito y mensajes de WhatsApp).
 - `img/t/`: las 41 ilustraciones en tamaño chico (tarjetas y grillas).
 - `img/f/`: las 41 ilustraciones en tamaño grande (vista ampliada).
+- `img/real/`: fotos reales del cuaderno y de las postales (para cambiarlas, reemplazá los archivos con el mismo nombre).
 
 ## Publicar en GitHub Pages
 
